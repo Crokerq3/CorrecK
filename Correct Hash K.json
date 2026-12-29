@@ -1,7 +1,7 @@
 {
   "_format": "kolotibablo-corrections",
   "_version": 1,
-  "exportedAt": "2026-12-29T03:09:26.738Z",
+  "exportedAt": "2026-12-29T03:12:38.124Z",
   "hashCorrections": {
     "a1dfee6c_d2fc31b2_5992": {
       "text": "866",
@@ -241287,10 +241287,6 @@
     "414a1fec_9e1f25c2_11288": {
       "text": "HA6WU",
       "ts": 1798450603475
-    },
-    "205b89de_ae1c1e74_17056": {
-      "text": "139",
-      "ts": 1798450603476
     },
     "528d069_b5d13b2f_20464": {
       "text": "J7KYGE",
